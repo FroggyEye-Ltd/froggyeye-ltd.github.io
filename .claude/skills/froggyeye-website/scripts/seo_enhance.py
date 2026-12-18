@@ -50,7 +50,8 @@ def app_jsonld(app):
         "operatingSystem": ", ".join(operating) if operating else "iOS, Android",
         "url": app_url(app).rstrip("/"),
         "image": app_url(app) + "icon.png",
-        "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"},
+        # Paid-upfront apps set "price" (GBP) in the registry; everything else is a free download.
+        "offers": {"@type": "Offer", "price": app.get("price", "0"), "priceCurrency": "GBP"},
         "publisher": PUBLISHER,
         **({"sameAs": sameAs} if sameAs else {})
     }

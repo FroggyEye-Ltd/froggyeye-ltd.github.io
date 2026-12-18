@@ -79,5 +79,10 @@
     "primary": "#F5B942", "primary_deep": "#B07A16", "violet": "#9A5B0C",
     "mint": "#FFE2A6", "yellow": "#F5B942",
     "bg": "#0E1319", "surface": "#171E26", "surface2": "#1C242E", "border": "#2E3743"
+  },
+  "meter_ink": {
+    "primary": "#FFB21E", "primary_deep": "#C9711A", "violet": "#9C4A00",
+    "mint": "#FFD46B", "yellow": "#FFD46B",
+    "bg": "#17140F", "surface": "#25201A", "surface2": "#2E2820", "border": "#4A3F30"
   }
 }

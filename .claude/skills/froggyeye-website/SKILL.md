@@ -48,6 +48,8 @@ The single source of truth for per-app metadata is `data/apps.json` in this skil
   Scripts build every link from `_common.app_url()`, which falls back to `<folder>.froggyeye.com`
 - `extra_pages` (optional) — extra HTML pages under the subdomain to list in the main sitemap
 - `llms_desc` (optional) — richer description for the root llms.txt line
+- `price` (optional) — GBP price string for a paid-upfront app (e.g. `"2.99"`); feeds the JSON-LD offer,
+  which otherwise says `0`. A paid-upfront app's content file has a single plan (currently: solarenergymeter)
 
 The page COPY for template-rendered apps lives in `data/content/<folder>.json` — headline,
 eyebrow, lead, chips, steps, features (with inline SVG icons), examples, plans, stats, faq,

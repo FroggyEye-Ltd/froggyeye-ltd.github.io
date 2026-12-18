@@ -297,6 +297,11 @@ def render_app(reg, content, themes):
         html = html.replace('</style>',
                             '\n@media (min-width: 921px) { .pricing { grid-template-columns: repeat(2, 1fr);'
                             ' max-width: 720px; margin-left: auto; margin-right: auto; } }\n</style>', 1)
+    # A paid-upfront app has a single plan: centre the one card.
+    if len(content["plans"]) == 1:
+        html = html.replace('</style>',
+                            '\n@media (min-width: 921px) { .pricing { grid-template-columns: 1fr;'
+                            ' max-width: 420px; margin-left: auto; margin-right: auto; } }\n</style>', 1)
     out = SITE_ROOT / reg["folder"] / "index.html"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html)
