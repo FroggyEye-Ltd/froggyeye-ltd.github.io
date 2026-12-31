@@ -6,8 +6,8 @@
 
 - Category: News · Education
 - Studio: Froggy Eye Ltd ([https://froggyeye.com](https://froggyeye.com))
-- App Store: Not yet listed.
-- Google Play: Not yet listed.
+- App Store: https://apps.apple.com/gb/app/sides-the-news-every-angle/id6822909350
+- Google Play: https://play.google.com/store/apps/details?id=com.froggyeye.sides
 - Privacy policy: https://mksoft-ltd.github.io/sides/privacy_policy.html
 
 ## About this app

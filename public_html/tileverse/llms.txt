@@ -7,7 +7,7 @@
 - Category: Games
 - Studio: Froggy Eye Ltd ([https://froggyeye.com](https://froggyeye.com))
 - App Store: https://apps.apple.com/gb/app/tileverse/id6758224449
-- Google Play: Not yet listed.
+- Google Play: https://play.google.com/store/apps/details?id=com.froggyeye.tileverse
 - Privacy policy: https://tileverse.froggyeye.com/privacy.html
 
 ## About this app

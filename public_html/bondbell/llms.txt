@@ -6,8 +6,8 @@
 
 - Category: Finance · Utilities
 - Studio: Froggy Eye Ltd ([https://froggyeye.com](https://froggyeye.com))
-- App Store: Not yet listed.
-- Google Play: Not yet listed.
+- App Store: https://apps.apple.com/gb/app/bondbell-bond-prize-checker/id6834613888
+- Google Play: https://play.google.com/store/apps/details?id=com.froggyeye.bondbell
 - Privacy policy: https://mksoft-ltd.github.io/bondbell/privacy_policy.html
 
 ## About this app

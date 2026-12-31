@@ -6,7 +6,7 @@
 
 - Category: Health & Fitness
 - Studio: Froggy Eye Ltd ([https://froggyeye.com](https://froggyeye.com))
-- App Store: Not yet listed.
+- App Store: https://apps.apple.com/gb/app/drift-sleep-sounds-noise/id6798006593
 - Google Play: https://play.google.com/store/apps/details?id=com.froggyeye.driftsounds
 
 ## About this app
